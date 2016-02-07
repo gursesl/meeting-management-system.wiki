@@ -1,1 +1,1 @@
-Welcome to the 64clicks wiki!
+Meeting management system
